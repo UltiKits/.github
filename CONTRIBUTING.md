@@ -33,7 +33,8 @@ even if the problem is in another repository.
 ## Open a pull request
 
 See the repository's README for how to build and test. Then fill in the pull
-request template. In most repositories, a check named `PR spec` reads the
+request template. If there is no template, copy the headings and lines below, and
+add `## AI use`. In most repositories, a check named `PR spec` reads the
 description and fails if one of these is missing:
 
 - `Closes #123`, with the number of an open issue in the same repository.
@@ -46,7 +47,8 @@ description and fails if one of these is missing:
 - `Breaking: none`, or what stops working for existing users.
 - `Docs: none`, or a link to the documentation change.
 
-Write each of the last three on its own line, once. Text inside `<!-- -->` does
+Write each of the last three on its own line, once. Start the line with `UAT:`,
+`Breaking:` or `Docs:`, with no bullet or backticks. Text inside `<!-- -->` does
 not count, and neither does a `Closes` line inside backticks or a code block.
 
 ## AI tools and automated accounts
@@ -54,7 +56,7 @@ not count, and neither does a `Closes` line inside backticks or a code block.
 You can use AI tools. The same rules apply to everyone:
 
 - Under `## AI use`, name the tools and say which parts they wrote. If you used
-  none, write `None`.
+  none, write `None`. If the template does not have this section, add it.
 - If the account is automated, say so there.
 - Include tests when you change code.
 - Be ready to answer review comments.
@@ -70,5 +72,5 @@ request will be closed.
   pull request what changed. Please keep "Allow edits by maintainers" on.
 - For larger things, we ask you to make the change.
 - If you do not reply for 14 days, a maintainer may continue the work in a new
-  pull request, keeping your commits and your name on them, or close yours. A
-  closed pull request can be opened again.
+  pull request, keeping your commits and your name on them, or close yours.
+  You can ask us to reopen a closed pull request.
