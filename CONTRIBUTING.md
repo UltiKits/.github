@@ -16,14 +16,15 @@ also have its own maintainers, who then make the decisions below for it.
    @wisdommen, accepts it by adding the `design:accepted` label and says who can
    write it. Only the project owner can skip this step; other maintainers cannot.
    Bug fixes and documentation do not need an accepted design.
-3. **Large features are by invitation.** Only maintainers and long-term
-   contributors invited by the project owner can send a pull request for one, and
-   the design must be accepted first. The owner says in the issue whether a
-   feature is large. Anyone can still propose one. If it is accepted, a
-   maintainer or an invited contributor writes it and credits you for the idea.
+3. **Large features are by invitation.** Only long-term contributors invited by
+   the project owner can send a pull request for one, and the design must be
+   accepted first. The owner says in the issue whether a feature is large.
+   Anyone can still propose one. If it is accepted, the project owner or an
+   invited contributor writes it and credits you for the idea.
 
-A pull request that skips one of these steps will be closed with a link to this
-guide.
+A pull request for a new feature, a new public API or a large feature without an
+accepted design will be closed with a link to this guide. If a pull request for a
+bug fix or documentation has no issue to close, we will ask you to add one.
 
 **Security problems:** do not open a public issue or pull request. Report them
 privately at <https://github.com/UltiKits/UltiTools-Reborn/security/advisories/new>,
@@ -58,7 +59,8 @@ You can use AI tools. The same rules apply to everyone:
 - Include tests when you change code.
 - Be ready to answer review comments.
 
-A pull request that does not meet these rules will be closed.
+If something is missing, we will ask you to add it. If you cannot, the pull
+request will be closed.
 
 ## After you open it
 
